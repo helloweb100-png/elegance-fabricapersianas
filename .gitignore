@@ -7,3 +7,6 @@ Thumbs.db
 .DS_Store
 *.log
 .cache/
+
+# Material privado del cliente (audios y fotos originales de WhatsApp): no publicar
+/whatsapp-*
