@@ -8,3 +8,6 @@ Thumbs.db
 
 # Material privado del cliente (audios y fotos originales de WhatsApp): no publicar
 /whatsapp-*
+
+# Conversación y archivos del cliente (datos bancarios y personales): no publicar
+/cambios/
